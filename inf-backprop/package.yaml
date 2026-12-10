@@ -127,7 +127,7 @@ library:
   - vector < 0.14
   - lens < 5.4
   - numhask < 0.14
-  - optics < 0.5
+  - optics < 0.6
   - safe < 0.4
   - vector-sized < 1.7
 tests:
