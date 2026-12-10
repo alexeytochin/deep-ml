@@ -112,7 +112,7 @@ library
     , isomorphism-class <0.4
     , lens <5.4
     , numhask <0.14
-    , optics <0.5
+    , optics <0.6
     , primitive <0.10
     , profunctors <5.7
     , safe <0.4
