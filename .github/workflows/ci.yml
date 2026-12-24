@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        lts: ['lts-23.0', 'lts-23.28', 'lts-24.71']
+        lts: ['lts-23.0', 'lts-23.28', 'lts-24.73', 'lts-25.2']
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
