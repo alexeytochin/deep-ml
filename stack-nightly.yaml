@@ -1,0 +1,13 @@
+# Used only by .github/workflows/dependency-update-check.yml
+# Stack only accepts a dated nightly here; the workflow overrides it with --resolver nightly.
+resolver: nightly-2026-12-22
+
+packages:
+  - inf-backprop
+  - simple-expr
+
+# Test dependencies missing from the nightly since its switch to GHC 9.14.
+# Remove once they are back in Stackage nightly.
+extra-deps:
+  - doctest-0.25.0.2
+  - ghc-paths-0.1.0.12

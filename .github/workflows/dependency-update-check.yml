@@ -22,13 +22,13 @@ jobs:
         run: stack upgrade
 
       - name: Set up Stack with LTS Snapshot
-        run: stack --resolver nightly setup
+        run: stack --stack-yaml stack-nightly.yaml --resolver nightly setup
 
       - name: Install Dependencies
-        run: stack --resolver nightly build --only-dependencies
+        run: stack --stack-yaml stack-nightly.yaml --resolver nightly build --only-dependencies
 
       - name: Build All Packages
-        run: stack --resolver nightly build --fast --test --no-run-benchmarks
+        run: stack --stack-yaml stack-nightly.yaml --resolver nightly build --fast --test --no-run-benchmarks
 
       - name: Check outdated dependencies for all packages
         id: outdated

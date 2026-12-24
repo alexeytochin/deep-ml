@@ -848,8 +848,8 @@ type RevDiffArg a b c d = RevDiff a b c -> d
 --    DVGS.fromTuple (cos theta * cos phi, cos theta * sin phi, sin theta)
 -- :}
 --
--- >>> sphericToVector' = customArgValDerivative autoArg boxedVectorVal sphericToVector
--- >>> sphericToVector' (0 :: Float, 0 :: Float)
+-- >>> sphericToVector' = customArgValDerivative autoArg boxedVectorVal sphericToVector :: (Float, Float) -> BoxedVector 3 (Float, Float)
+-- >>> sphericToVector' (0, 0)
 -- Vector [(0.0,0.0),(0.0,1.0),(1.0,0.0)]
 class
   (Additive (DerivativeRoot a), Additive (DerivativeCoarg a)) =>
